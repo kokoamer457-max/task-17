@@ -1,0 +1,161 @@
+.hero-section{
+    height:700px;
+    background:linear-gradient(to right, #4248bd , #2b6cd4);
+    display:flex;
+}
+.hero-section .photo img{
+    width:100%;
+    height:600px;
+    margin-left:70px;
+    margin-top:50px;
+}
+.hero-section .content{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:start;
+    height:100%;
+    color:white;
+    gap:20px;
+    padding-left:200px;
+    width:620px;
+    
+}
+.hero-section .content .f{
+    display:flex;
+}
+.hero-section .content .f .sec{
+    color: orange;
+    margin-left:4px;
+}
+
+.hero-section .content p{
+    font-size:20px;
+    font-weight:bold;
+    text-transform:capitalize;
+}
+
+.hero-section .content h1{
+    font-size:50px;
+    font-weight:bold;
+}
+.hero-section .content .free{
+    display:flex;
+    gap:10px;
+}
+.hero-section .content .free a{
+    text-decoration:underline;
+    color:white;
+    font-size:20px;
+    font-weight:bold;
+}
+.hero-section .content .b{
+    display:flex;
+    gap:50px;
+}
+.hero-section .content .b button{
+    padding:8px 30px;
+    font-size:15px;
+    font-weight:bold;
+    border-radius:8px;
+    border:none;
+    cursor:pointer;
+    color:white;
+    background-color:orange;
+    transition:all 0.3s;
+}
+.hero-section .content .b button:hover{
+    color:blue;
+    background-color:white;
+}
+.hero-section .content .b .price{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+.hero-section .content .b .price span{
+    font-size:17px;
+    font-weight:bold;
+    color:orange;
+
+}
+
+
+@media (max-width: 1440px) {
+    .hero-section {
+        min-height: 600px;
+    }
+    .hero-section .content {
+        padding-left: 60px;
+        width: 50%;
+        
+
+    }
+    .hero-section .content h1 {
+        font-size: 40px;
+    }
+    .hero-section .content p,
+    .hero-section .content .free a {
+        font-size: 18px;
+    }
+    .hero-section .photo {
+        padding: 40px 30px 0;
+        width: 50%;
+    }
+    .hero-section .photo img {
+        height: 500px;
+        width: 80%;
+        
+
+    }
+}
+
+
+@media (max-width: 768px) {
+    .hero-section {
+        flex-direction: column;
+        min-height: auto;
+    }
+    .hero-section .content {
+        width: auto;
+        align-items: center;
+        text-align: center;
+        padding: 40px 20px;
+    }
+    .hero-section .content .f,
+    .hero-section .content .free,
+    .hero-section .content .b {
+        justify-content: center;
+    }
+    .hero-section .photo {
+        padding: 0 20px;
+        transform: translate(100px,-80px);
+    }
+    .hero-section .photo img {
+        max-height: 400px;
+        width: 100%;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .hero-section .content h1 {
+        font-size: 30px;
+    }
+    .hero-section .content p,
+    .hero-section .content .free a {
+        font-size: 16px;
+    }
+    .hero-section .content .b {
+        gap: 20px;
+    }
+    .hero-section .photo {
+        padding: 0 20px;
+        transform: translate(-30px,-50px)
+    }
+    .hero-section .photo img {
+        max-height: 400px;
+        width: 275px;
+    }
+
+}
