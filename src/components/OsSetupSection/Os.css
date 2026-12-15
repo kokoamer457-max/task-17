@@ -1,0 +1,143 @@
+.os-setup-section {
+    width: auto;
+    height: auto;
+    background-color: white;
+    padding: 64px 24px;
+}
+
+.os-setup-container {
+    width: 1000px;
+    margin: 0 auto;
+}
+
+.os-setup-header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.os-setup-header h2 {
+    font-size: 40px;
+    font-weight: 700;
+    color: black;
+    line-height: 1.2;
+    margin-bottom: 14px;
+}
+
+.os-setup-header p {
+    font-size: 16px;
+    font-weight: 400;
+    color: gray;
+    line-height: 1.65;
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.os-setup-icons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px 30px;
+    transform: translateX(70px);
+}
+
+.os-item {
+    width: calc(33% - 20px);
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 6px 10px;
+}
+
+.os-icon {
+    font-size: 38px;
+    flex-shrink: 0;
+}
+
+.os-name {
+    font-size: 20px;
+    font-weight: bold;
+    color: black;
+}
+
+
+@media (max-width: 1024px) {
+    .os-setup-section {
+        padding: 58px 22px;
+    }
+    .os-setup-container {
+        max-width: 700px;
+    }
+    .os-setup-header h2 {
+        font-size: 36px;
+    }
+    .os-icon {
+        font-size: 34px;
+    }
+    .os-name {
+        font-size: 19px;
+    }
+}
+
+
+@media (max-width: 786px) {
+    .os-setup-section {
+        padding: 48px 20px;
+    }
+    .os-setup-container {
+        max-width: 400px;
+    }
+    .os-setup-header {
+        margin-bottom: 32px;
+    }
+    .os-setup-header h2 {
+        font-size: 30px;
+    }
+    .os-setup-icons {
+        gap: 28px 20px;
+    }
+    .os-item {
+        width: calc(50% - 10px);
+        gap: 14px;
+    }
+    .os-icon {
+        font-size: 32px;
+    }
+    .os-name {
+        font-size: 18px;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .os-setup-section {
+        padding: 36px 16px;
+    }
+    .os-setup-container {
+        min-width: 50px;
+    }
+    .os-setup-header {
+        margin-bottom: 24px;
+    }
+    .os-setup-header h2 {
+        font-size: 24px;
+    }
+    .os-setup-header p {
+        font-size: 14px;
+    }
+    .os-setup-icons {
+        gap: 16px;
+        transform: translateX(-10px);
+    }
+    .os-item {
+        width: 100%;               
+        justify-content: center;
+        max-width: 240px;
+    }
+    .os-icon {
+        font-size: 28px;
+    }
+    .os-name {
+        font-size: 16px;
+    }
+}

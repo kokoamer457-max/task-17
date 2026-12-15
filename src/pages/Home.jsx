@@ -4,6 +4,8 @@ import Navbar from "../components/Navbar/Navbar";
 import SecondSection from "../components/SecondSection/Second";
 import LastSection from "../components/LastSection/Last";
 import "./Home.css";
+import OsSetupSection from "../components/OsSetupSection/Os";
+import CustomerOpinions from "../components/CustomerOpinions/Customer";
 
 
 
@@ -15,6 +17,8 @@ export default function Home() {
             <CardsSection />
             <SecondSection />
             <LastSection  />
+            <OsSetupSection />
+            <CustomerOpinions />
             
 
         </div>

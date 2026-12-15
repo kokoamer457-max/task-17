@@ -62,6 +62,7 @@
     .last-section{
         display: flex;
         flex-direction: column;
+        height: 900px;
     }
     .last-section .photo{
         width: 100%;
